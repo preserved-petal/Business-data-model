@@ -1,0 +1,9 @@
+ID,Source,URL,Evidence
+P01,Preserved Petals live storefront,https://preserved-petal.github.io/,"Direct browser observation on 28 November 2026: 87 pieces, pricing guide, quote/WhatsApp journey and current payment/timeline wording."
+P02,Preserved Petals public source repository,https://github.com/preserved-petal/preserved-petal.github.io,Catalogue snapshot: 87 records in 21 categories. Only 11 product records have an explicit price string; the live guide also gives category starting prices.
+P03,Karthikaa: artisanal gifting and resin collection,https://www.karthikaa.com/,Direct brand site; keychains from ₹199 and resin coasters from ₹399 each / ₹799 for two; not a like-for-like specification.
+P04,FNP: personalised resin bookmark,https://www.fnp.com/gift/pink-personalised-bookmark,"Official listing shows ₹699 and free delivery, subject to availability/terms; not evidence of Preserved Petals willingness to pay."
+P05,ASK Resin Craft Studio: personalised gifts,https://www.askresincraftstudio.com/personalised-gifts-delhi-ncr/,Handmade quote/WhatsApp competitor. Page still shows a sale ending 15 November 2026; expired sale amounts are not used as current pricing.
+P06,Shaahi Decor: bouquet preservation,https://shaahidecor.com/blogs/news/preserving-wedding-bouquet,"Specialist preservation category benchmark, not proof that Preserved Petals currently accepts customer bouquets."
+P07,WhatsApp Business App,https://whatsappbusiness.com/products/business-app/,Official small-business product overview; no API subscription or paid automation is proposed.
+P08,Google Business Profile eligibility,https://support.google.com/business/answer/3038177,Official guidance: qualifying physical/customer-facing or service-area business; an online-only shop should not assume eligibility.

@@ -1,0 +1,1 @@
+{"name":"preserved-petals-business-model","private":true,"type":"module","scripts":{"test":"node --test tests/math.test.js"},"devDependencies":{"playwright":"1.62.1"}}

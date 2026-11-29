@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-28",
+  "assumptions": {
+    "hourly_labour": 180,
+    "collection_reserve": 0.02,
+    "material_waste": 0.05,
+    "maker_hours": 80,
+    "fixed_cost": 15000,
+    "corporate_trial_moq": 25,
+    "deposit": 0.5,
+    "target_contribution": 0.3
+  },
+  "lanes": [
+    {
+      "name": "Everyday gift bundle",
+      "price": 699,
+      "materials": 180,
+      "hours": 1,
+      "pack": 60,
+      "shipping": 0,
+      "acquisition": 70,
+      "labour": 180,
+      "fees": 13.98,
+      "waste": 9.0,
+      "cost": 512.98,
+      "contribution": 186.01999999999998,
+      "margin": 0.26612303290414874
+    },
+    {
+      "name": "Personalised keepsake",
+      "price": 1499,
+      "materials": 400,
+      "hours": 2,
+      "pack": 100,
+      "shipping": 0,
+      "acquisition": 100,
+      "labour": 360,
+      "fees": 29.98,
+      "waste": 20.0,
+      "cost": 1009.98,
+      "contribution": 489.02,
+      "margin": 0.32623082054703134
+    },
+    {
+      "name": "Corporate gift unit",
+      "price": 650,
+      "materials": 160,
+      "hours": 0.6,
+      "pack": 70,
+      "shipping": 15,
+      "acquisition": 20,
+      "labour": 108.0,
+      "fees": 13.0,
+      "waste": 8.0,
+      "cost": 394.0,
+      "contribution": 256.0,
+      "margin": 0.39384615384615385
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Low demand",
+      "quantities": [
+        10,
+        6,
+        0
+      ],
+      "revenue": 15984,
+      "contribution": 4794.32,
+      "hours": 22.0,
+      "capacity": 80,
+      "fixed": 15000,
+      "profit": -10205.68,
+      "feasible": true,
+      "breakeven": 50009.17752673998
+    },
+    {
+      "name": "Base planning case",
+      "quantities": [
+        20,
+        12,
+        40
+      ],
+      "revenue": 57968,
+      "contribution": 19828.64,
+      "hours": 68.0,
+      "capacity": 80,
+      "fixed": 15000,
+      "profit": 4828.639999999999,
+      "feasible": true,
+      "breakeven": 43851.72155024248
+    },
+    {
+      "name": "Stretch at current capacity",
+      "quantities": [
+        40,
+        20,
+        80
+      ],
+      "revenue": 109940,
+      "contribution": 37701.2,
+      "hours": 128.0,
+      "capacity": 80,
+      "fixed": 15000,
+      "profit": 22701.199999999997,
+      "feasible": false,
+      "breakeven": 43741.31327384805
+    },
+    {
+      "name": "Growth with added capacity",
+      "quantities": [
+        40,
+        20,
+        80
+      ],
+      "revenue": 109940,
+      "contribution": 37701.2,
+      "hours": 128.0,
+      "capacity": 160,
+      "fixed": 22000,
+      "profit": 15701.199999999997,
+      "feasible": true,
+      "breakeven": 64153.92613497714
+    }
+  ],
+  "status": "Provisional owner-review model; actual city, costs and capacity not supplied."
+}

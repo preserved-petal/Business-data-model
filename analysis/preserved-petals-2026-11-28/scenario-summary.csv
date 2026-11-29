@@ -1,0 +1,5 @@
+Scenario,Bundles,Premium pieces,Corporate gift units,Revenue INR,Contribution INR,Fixed cost INR,Operating surplus INR,Maker hours,Capacity hours,Feasible
+Low demand,10,6,0,15984,4794.32,15000,-10205.68,22.0,80,True
+Base planning case,20,12,40,57968,19828.64,15000,4828.64,68.0,80,True
+Stretch at current capacity,40,20,80,109940,37701.2,15000,22701.2,128.0,80,False
+Growth with added capacity,40,20,80,109940,37701.2,22000,15701.2,128.0,160,True

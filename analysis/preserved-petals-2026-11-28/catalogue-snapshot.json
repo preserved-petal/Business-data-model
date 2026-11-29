@@ -1,0 +1,915 @@
+{
+  "categories": [
+    {
+      "slug": "signature-collection",
+      "name": "Signature Collection",
+      "desc": "Our foundational designs — the very first pieces that started it all",
+      "price": null
+    },
+    {
+      "slug": "fresh-off-the-workbench",
+      "name": "Fresh Off the Workbench",
+      "desc": "A peek at a recent day's freshly finished pieces",
+      "price": null
+    },
+    {
+      "slug": "hair-combs",
+      "name": "Hair Combs",
+      "desc": "Delicate combs finished with real preserved flowers",
+      "price": "INR 120* onwards"
+    },
+    {
+      "slug": "bookmarks",
+      "name": "Bookmarks",
+      "desc": "Pressed-flower bookmarks for the booklover within us",
+      "price": "INR 120* onwards"
+    },
+    {
+      "slug": "vases",
+      "name": "Vases",
+      "desc": "Preserved flowers set into elegant display vases",
+      "price": null
+    },
+    {
+      "slug": "friendship-day-specials",
+      "name": "Friendship Day Specials",
+      "desc": "Custom pieces made for Friendship Day",
+      "price": null
+    },
+    {
+      "slug": "blessings-deity-art",
+      "name": "Blessings & Deity Art",
+      "desc": "Monks, Ganesh, Buddha, Shiva Linga and Bal Krishna, hand-finished with dried and preserved florals",
+      "price": null
+    },
+    {
+      "slug": "pet-name-tags",
+      "name": "Pet Name Tags",
+      "desc": "Custom name tags for your fur baby",
+      "price": null
+    },
+    {
+      "slug": "puja-thali",
+      "name": "Puja Thali",
+      "desc": "Mini puja thalis finished with preserved florals",
+      "price": null
+    },
+    {
+      "slug": "bangles",
+      "name": "Bangles",
+      "desc": "Bangles set with real preserved flowers",
+      "price": "INR 99* onwards"
+    },
+    {
+      "slug": "baby-shower-godh-bharai-gifts",
+      "name": "Baby Shower & Godh Bharai Gifts",
+      "desc": "Keepsakes made for baby showers and godh bharai celebrations",
+      "price": null
+    },
+    {
+      "slug": "corporate-gifting",
+      "name": "Corporate Gifting",
+      "desc": "Elegant, personalised gifting for corporate occasions",
+      "price": null
+    },
+    {
+      "slug": "custom-frames",
+      "name": "Custom Frames",
+      "desc": "Personalised photo frames finished with preserved flowers",
+      "price": null
+    },
+    {
+      "slug": "decor-figurines",
+      "name": "Decor Figurines",
+      "desc": "Standalone decor pieces for shelves and tabletops",
+      "price": null
+    },
+    {
+      "slug": "flower-bouquets",
+      "name": "Flower Bouquets",
+      "desc": "Small preserved bouquets for gifting or display",
+      "price": null
+    },
+    {
+      "slug": "rakhi",
+      "name": "Rakhi",
+      "desc": "Rakhis finished with real preserved flowers",
+      "price": "INR 150* onwards"
+    },
+    {
+      "slug": "chess-sets",
+      "name": "Chess Sets",
+      "desc": "Full chess boards and hand-finished pieces",
+      "price": "Set of 32 pieces from INR 799* / board from INR 700* / board + pieces from INR 1500*"
+    },
+    {
+      "slug": "coasters",
+      "name": "Coasters",
+      "desc": "Coasters set with preserved flowers, made to order",
+      "price": "Set of 2 from INR 400* onwards"
+    },
+    {
+      "slug": "orchid-art",
+      "name": "Orchid Art",
+      "desc": "Orchids preserved in glass and resin display pieces",
+      "price": null
+    },
+    {
+      "slug": "custom-3d-blocks",
+      "name": "Custom 3D Blocks",
+      "desc": "Self-standing personalised resin blocks",
+      "price": null
+    },
+    {
+      "slug": "farewell-gifts",
+      "name": "Farewell Gifts",
+      "desc": "Premium farewell keepsakes with display stand and gift packaging",
+      "price": null
+    }
+  ],
+  "products": [
+    {
+      "id": "PP001",
+      "num": 1,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003008-PHOTO-2026-06-23-10-29-47.jpg"
+    },
+    {
+      "id": "PP002",
+      "num": 2,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003009-PHOTO-2026-06-23-10-29-45.jpg"
+    },
+    {
+      "id": "PP003",
+      "num": 3,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003010-PHOTO-2026-06-23-10-29-45.jpg"
+    },
+    {
+      "id": "PP004",
+      "num": 4,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003011-PHOTO-2026-06-23-10-29-45.jpg"
+    },
+    {
+      "id": "PP005",
+      "num": 5,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003012-PHOTO-2026-06-23-10-29-46.jpg"
+    },
+    {
+      "id": "PP006",
+      "num": 6,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003013-PHOTO-2026-06-23-10-29-46.jpg"
+    },
+    {
+      "id": "PP007",
+      "num": 7,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003014-PHOTO-2026-06-23-10-29-46.jpg"
+    },
+    {
+      "id": "PP008",
+      "num": 8,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003015-PHOTO-2026-06-23-10-29-47.jpg"
+    },
+    {
+      "id": "PP009",
+      "num": 9,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003016-PHOTO-2026-06-23-10-29-47.jpg"
+    },
+    {
+      "id": "PP010",
+      "num": 10,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003017-PHOTO-2026-06-23-10-29-47.jpg"
+    },
+    {
+      "id": "PP011",
+      "num": 11,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003018-PHOTO-2026-06-23-10-29-48.jpg"
+    },
+    {
+      "id": "PP012",
+      "num": 12,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003019-PHOTO-2026-06-23-10-29-48.jpg"
+    },
+    {
+      "id": "PP013",
+      "num": 13,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003020-PHOTO-2026-06-23-10-29-48.jpg"
+    },
+    {
+      "id": "PP014",
+      "num": 14,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003027-PHOTO-2026-06-23-10-38-31.jpg"
+    },
+    {
+      "id": "PP015",
+      "num": 15,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003028-PHOTO-2026-06-23-10-38-31.jpg"
+    },
+    {
+      "id": "PP016",
+      "num": 16,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003029-PHOTO-2026-06-23-10-38-32.jpg"
+    },
+    {
+      "id": "PP017",
+      "num": 17,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003030-PHOTO-2026-06-23-10-38-32.jpg"
+    },
+    {
+      "id": "PP018",
+      "num": 18,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003031-PHOTO-2026-06-23-10-38-32.jpg"
+    },
+    {
+      "id": "PP019",
+      "num": 19,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003032-PHOTO-2026-06-23-10-38-33.jpg"
+    },
+    {
+      "id": "PP020",
+      "num": 20,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003033-PHOTO-2026-06-23-10-38-33.jpg"
+    },
+    {
+      "id": "PP021",
+      "num": 21,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003034-PHOTO-2026-06-23-10-38-33.jpg"
+    },
+    {
+      "id": "PP022",
+      "num": 22,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003035-PHOTO-2026-06-23-10-38-34.jpg"
+    },
+    {
+      "id": "PP023",
+      "num": 23,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003036-PHOTO-2026-06-23-10-38-34.jpg"
+    },
+    {
+      "id": "PP024",
+      "num": 24,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003037-PHOTO-2026-06-23-10-38-34.jpg"
+    },
+    {
+      "id": "PP025",
+      "num": 25,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003038-PHOTO-2026-06-23-10-38-35.jpg"
+    },
+    {
+      "id": "PP026",
+      "num": 26,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003039-PHOTO-2026-06-23-10-38-35.jpg"
+    },
+    {
+      "id": "PP027",
+      "num": 27,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003046-PHOTO-2026-06-23-12-41-07.jpg"
+    },
+    {
+      "id": "PP028",
+      "num": 28,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003047-PHOTO-2026-06-23-12-41-07.jpg"
+    },
+    {
+      "id": "PP029",
+      "num": 29,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003048-PHOTO-2026-06-23-12-41-07.jpg"
+    },
+    {
+      "id": "PP030",
+      "num": 30,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003049-PHOTO-2026-06-23-12-41-08.jpg"
+    },
+    {
+      "id": "PP031",
+      "num": 31,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003050-PHOTO-2026-06-23-12-41-08.jpg"
+    },
+    {
+      "id": "PP032",
+      "num": 32,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003051-PHOTO-2026-06-23-12-41-08.jpg"
+    },
+    {
+      "id": "PP033",
+      "num": 33,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003052-PHOTO-2026-06-23-12-41-09.jpg"
+    },
+    {
+      "id": "PP034",
+      "num": 34,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003053-PHOTO-2026-06-23-12-41-09.jpg"
+    },
+    {
+      "id": "PP035",
+      "num": 35,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003054-PHOTO-2026-06-23-12-41-09.jpg"
+    },
+    {
+      "id": "PP036",
+      "num": 36,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003055-PHOTO-2026-06-23-12-41-10.jpg"
+    },
+    {
+      "id": "PP037",
+      "num": 37,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003056-PHOTO-2026-06-23-12-41-10.jpg"
+    },
+    {
+      "id": "PP038",
+      "num": 38,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003057-PHOTO-2026-06-23-12-41-10.jpg"
+    },
+    {
+      "id": "PP039",
+      "num": 39,
+      "category": "signature-collection",
+      "categoryName": "Signature Collection",
+      "title": "Signature Collection",
+      "price": null,
+      "image": "images/00003058-PHOTO-2026-06-23-12-41-11.jpg"
+    },
+    {
+      "id": "PP040",
+      "num": 40,
+      "category": "fresh-off-the-workbench",
+      "categoryName": "Fresh Off the Workbench",
+      "title": "Fresh Off the Workbench",
+      "price": null,
+      "image": "images/00003095-PHOTO-2026-06-28-18-12-59.jpg"
+    },
+    {
+      "id": "PP041",
+      "num": 41,
+      "category": "fresh-off-the-workbench",
+      "categoryName": "Fresh Off the Workbench",
+      "title": "Fresh Off the Workbench",
+      "price": null,
+      "image": "images/00003096-PHOTO-2026-06-28-18-12-59.jpg"
+    },
+    {
+      "id": "PP042",
+      "num": 42,
+      "category": "fresh-off-the-workbench",
+      "categoryName": "Fresh Off the Workbench",
+      "title": "Fresh Off the Workbench",
+      "price": null,
+      "image": "images/00003097-PHOTO-2026-06-28-18-13-00.jpg"
+    },
+    {
+      "id": "PP043",
+      "num": 43,
+      "category": "fresh-off-the-workbench",
+      "categoryName": "Fresh Off the Workbench",
+      "title": "Fresh Off the Workbench",
+      "price": null,
+      "image": "images/00003098-PHOTO-2026-06-28-18-13-00.jpg"
+    },
+    {
+      "id": "PP044",
+      "num": 44,
+      "category": "hair-combs",
+      "categoryName": "Hair Combs",
+      "title": "A comb for your little princess",
+      "price": "INR 120* onwards",
+      "image": "images/00003123-PHOTO-2026-06-30-07-44-20.jpg"
+    },
+    {
+      "id": "PP045",
+      "num": 45,
+      "category": "hair-combs",
+      "categoryName": "Hair Combs",
+      "title": "A comb for your little prince",
+      "price": "INR 120* onwards",
+      "image": "images/00003124-PHOTO-2026-06-30-07-45-00.jpg"
+    },
+    {
+      "id": "PP046",
+      "num": 46,
+      "category": "bookmarks",
+      "categoryName": "Bookmarks",
+      "title": "Bookmarks for the booklover within us",
+      "price": "INR 120* onwards",
+      "image": "images/00003126-PHOTO-2026-06-30-07-47-18.jpg"
+    },
+    {
+      "id": "PP047",
+      "num": 47,
+      "category": "bookmarks",
+      "categoryName": "Bookmarks",
+      "title": "Bookmark design",
+      "price": "INR 120* onwards",
+      "image": "images/00003218-PHOTO-2026-07-27-10-33-28.jpg"
+    },
+    {
+      "id": "PP048",
+      "num": 48,
+      "category": "bookmarks",
+      "categoryName": "Bookmarks",
+      "title": "Bookmark design",
+      "price": "INR 120* onwards",
+      "image": "images/00003219-PHOTO-2026-07-27-10-34-16.jpg"
+    },
+    {
+      "id": "PP049",
+      "num": 49,
+      "category": "vases",
+      "categoryName": "Vases",
+      "title": "Vase",
+      "price": null,
+      "image": "images/00003127-PHOTO-2026-06-30-07-48-30.jpg"
+    },
+    {
+      "id": "PP050",
+      "num": 50,
+      "category": "vases",
+      "categoryName": "Vases",
+      "title": "Vase",
+      "price": null,
+      "image": "images/00003128-PHOTO-2026-06-30-07-48-54.jpg"
+    },
+    {
+      "id": "PP051",
+      "num": 51,
+      "category": "friendship-day-specials",
+      "categoryName": "Friendship Day Specials",
+      "title": "Friendship Day",
+      "price": null,
+      "image": "images/00003129-PHOTO-2026-06-30-07-49-24.jpg"
+    },
+    {
+      "id": "PP052",
+      "num": 52,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Little Blessing from monk and Ganesh — candle holder, monk, Ganesh and tray also sold individually",
+      "price": null,
+      "image": "images/00003132-PHOTO-2026-06-30-07-52-05.jpg"
+    },
+    {
+      "id": "PP053",
+      "num": 53,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Shiva Linga",
+      "price": null,
+      "image": "images/00003168-PHOTO-2026-07-13-22-22-32.jpg"
+    },
+    {
+      "id": "PP054",
+      "num": 54,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Turtle and Buddha",
+      "price": null,
+      "image": "images/00003170-PHOTO-2026-07-13-22-23-53.jpg"
+    },
+    {
+      "id": "PP055",
+      "num": 55,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Turtle and Buddha",
+      "price": null,
+      "image": "images/00003171-PHOTO-2026-07-13-22-23-53.jpg"
+    },
+    {
+      "id": "PP056",
+      "num": 56,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Turtle and Buddha",
+      "price": null,
+      "image": "images/00003172-PHOTO-2026-07-13-22-23-54.jpg"
+    },
+    {
+      "id": "PP057",
+      "num": 57,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Turtle and Buddha",
+      "price": null,
+      "image": "images/00003173-PHOTO-2026-07-13-22-23-54.jpg"
+    },
+    {
+      "id": "PP058",
+      "num": 58,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Turtle and Buddha",
+      "price": null,
+      "image": "images/00003174-PHOTO-2026-07-13-22-23-55.jpg"
+    },
+    {
+      "id": "PP059",
+      "num": 59,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Turtle and Buddha",
+      "price": null,
+      "image": "images/00003175-PHOTO-2026-07-13-22-23-55.jpg"
+    },
+    {
+      "id": "PP060",
+      "num": 60,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Buddha obsession",
+      "price": null,
+      "image": "images/00003198-PHOTO-2026-07-21-10-07-07.jpg"
+    },
+    {
+      "id": "PP061",
+      "num": 61,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Buddha obsession",
+      "price": null,
+      "image": "images/00003199-PHOTO-2026-07-21-10-07-07.jpg"
+    },
+    {
+      "id": "PP062",
+      "num": 62,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Buddha obsession",
+      "price": null,
+      "image": "images/00003200-PHOTO-2026-07-21-10-07-07.jpg"
+    },
+    {
+      "id": "PP063",
+      "num": 63,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Bal Krishna in a lotus pond (4 inch) — with miniature boat, fish, lotus, leaves and dried Chrysanthemum (Sevanthi) detailing",
+      "price": null,
+      "image": "images/00003209-PHOTO-2026-07-27-07-33-05.jpg"
+    },
+    {
+      "id": "PP064",
+      "num": 64,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Bal Krishna in a lotus pond (4 inch)",
+      "price": null,
+      "image": "images/00003210-PHOTO-2026-07-27-07-33-05.jpg"
+    },
+    {
+      "id": "PP065",
+      "num": 65,
+      "category": "blessings-deity-art",
+      "categoryName": "Blessings & Deity Art",
+      "title": "Bal Krishna in a lotus pond (4 inch)",
+      "price": null,
+      "image": "images/00003211-PHOTO-2026-07-27-07-33-06.jpg"
+    },
+    {
+      "id": "PP066",
+      "num": 66,
+      "category": "pet-name-tags",
+      "categoryName": "Pet Name Tags",
+      "title": "Name tag for your fur baby",
+      "price": null,
+      "image": "images/00003149-PHOTO-2026-07-06-08-10-05.jpg"
+    },
+    {
+      "id": "PP067",
+      "num": 67,
+      "category": "pet-name-tags",
+      "categoryName": "Pet Name Tags",
+      "title": "Name tag for your fur baby",
+      "price": null,
+      "image": "images/00003151-PHOTO-2026-07-06-08-12-19.jpg"
+    },
+    {
+      "id": "PP068",
+      "num": 68,
+      "category": "puja-thali",
+      "categoryName": "Puja Thali",
+      "title": "Mini puja thali",
+      "price": null,
+      "image": "images/00003154-PHOTO-2026-07-06-08-13-30.jpg"
+    },
+    {
+      "id": "PP069",
+      "num": 69,
+      "category": "bangles",
+      "categoryName": "Bangles",
+      "title": "Bangle",
+      "price": "INR 99* onwards",
+      "image": "images/00003155-PHOTO-2026-07-06-08-14-14.jpg"
+    },
+    {
+      "id": "PP070",
+      "num": 70,
+      "category": "bangles",
+      "categoryName": "Bangles",
+      "title": "Bangle / business card holder",
+      "price": "INR 99* onwards",
+      "image": "images/00003156-PHOTO-2026-07-06-08-15-01.jpg"
+    },
+    {
+      "id": "PP071",
+      "num": 71,
+      "category": "baby-shower-godh-bharai-gifts",
+      "categoryName": "Baby Shower & Godh Bharai Gifts",
+      "title": "A gift for baby shower / Godh Bharai",
+      "price": null,
+      "image": "images/00003158-PHOTO-2026-07-06-08-20-20.jpg"
+    },
+    {
+      "id": "PP072",
+      "num": 72,
+      "category": "corporate-gifting",
+      "categoryName": "Corporate Gifting",
+      "title": "Corporate gifting",
+      "price": null,
+      "image": "images/00003164-PHOTO-2026-07-09-14-11-57.jpg"
+    },
+    {
+      "id": "PP073",
+      "num": 73,
+      "category": "corporate-gifting",
+      "categoryName": "Corporate Gifting",
+      "title": "Corporate gifting",
+      "price": null,
+      "image": "images/00003165-PHOTO-2026-07-09-14-11-57.jpg"
+    },
+    {
+      "id": "PP074",
+      "num": 74,
+      "category": "corporate-gifting",
+      "categoryName": "Corporate Gifting",
+      "title": "Corporate gifting",
+      "price": null,
+      "image": "images/00003166-PHOTO-2026-07-09-14-11-58.jpg"
+    },
+    {
+      "id": "PP075",
+      "num": 75,
+      "category": "custom-frames",
+      "categoryName": "Custom Frames",
+      "title": "Mother and daughter's love",
+      "price": null,
+      "image": "images/00003176-PHOTO-2026-07-13-22-24-40.jpg"
+    },
+    {
+      "id": "PP076",
+      "num": 76,
+      "category": "custom-frames",
+      "categoryName": "Custom Frames",
+      "title": "4x6 customised birthday-wish photo frame with stand — dried flowers, pearls, miniature resin leaves and musical notes",
+      "price": null,
+      "image": "images/00003212-PHOTO-2026-07-27-07-36-30.jpg"
+    },
+    {
+      "id": "PP077",
+      "num": 77,
+      "category": "decor-figurines",
+      "categoryName": "Decor Figurines",
+      "title": "Elephant",
+      "price": null,
+      "image": "images/00003177-PHOTO-2026-07-13-22-25-01.jpg"
+    },
+    {
+      "id": "PP078",
+      "num": 78,
+      "category": "flower-bouquets",
+      "categoryName": "Flower Bouquets",
+      "title": "Small flower bouquet with red and yellow roses",
+      "price": null,
+      "image": "images/00003178-PHOTO-2026-07-13-22-25-45.jpg"
+    },
+    {
+      "id": "PP079",
+      "num": 79,
+      "category": "rakhi",
+      "categoryName": "Rakhi",
+      "title": "Rakhi",
+      "price": "INR 150* onwards",
+      "image": "images/00003180-PHOTO-2026-07-13-22-30-26.jpg"
+    },
+    {
+      "id": "PP080",
+      "num": 80,
+      "category": "chess-sets",
+      "categoryName": "Chess Sets",
+      "title": "Chess piece of the week",
+      "price": "Set of 32 pieces from INR 799* / board from INR 700* / board + pieces from INR 1500*",
+      "image": "images/00003193-PHOTO-2026-07-21-10-04-54.jpg"
+    },
+    {
+      "id": "PP081",
+      "num": 81,
+      "category": "coasters",
+      "categoryName": "Coasters",
+      "title": "Birthday gift ordered — turtle in a small coaster",
+      "price": "Set of 2 from INR 400* onwards",
+      "image": "images/00003195-PHOTO-2026-07-21-10-06-07.jpg"
+    },
+    {
+      "id": "PP082",
+      "num": 82,
+      "category": "coasters",
+      "categoryName": "Coasters",
+      "title": "Turtle in a small coaster",
+      "price": "Set of 2 from INR 400* onwards",
+      "image": "images/00003196-PHOTO-2026-07-21-10-06-07.jpg"
+    },
+    {
+      "id": "PP083",
+      "num": 83,
+      "category": "orchid-art",
+      "categoryName": "Orchid Art",
+      "title": "Orchid in a ball",
+      "price": null,
+      "image": "images/00003201-PHOTO-2026-07-21-10-08-31.jpg"
+    },
+    {
+      "id": "PP084",
+      "num": 84,
+      "category": "orchid-art",
+      "categoryName": "Orchid Art",
+      "title": "Orchid in a ball",
+      "price": null,
+      "image": "images/00003202-PHOTO-2026-07-21-10-08-48.jpg"
+    },
+    {
+      "id": "PP085",
+      "num": 85,
+      "category": "orchid-art",
+      "categoryName": "Orchid Art",
+      "title": "Orchid in a pyramid",
+      "price": null,
+      "image": "images/00003203-PHOTO-2026-07-21-10-09-12.jpg"
+    },
+    {
+      "id": "PP086",
+      "num": 86,
+      "category": "custom-3d-blocks",
+      "categoryName": "Custom 3D Blocks",
+      "title": "Self-standing 8 inch customised 3D birthday block — embedded with cloud, moss, sand and stone",
+      "price": null,
+      "image": "images/00003213-PHOTO-2026-07-27-07-42-42.jpg"
+    },
+    {
+      "id": "PP087",
+      "num": 87,
+      "category": "farewell-gifts",
+      "categoryName": "Farewell Gifts",
+      "title": "Customised 9 inch farewell gift — pressed dried spider grass flowers, gold foil, pearls, golden stones, gold metal display stand, premium box with satin ribbon",
+      "price": null,
+      "image": "images/00003215-PHOTO-2026-07-27-07-52-35.jpg"
+    }
+  ]
+}
